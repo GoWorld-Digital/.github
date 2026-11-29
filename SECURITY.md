@@ -1,0 +1,2 @@
+# Security
+Report vulnerabilities privately through an authorized organizational maintainer or GitHub private vulnerability reporting when enabled. Do not publish credentials, personal information or exploit details in public issues. Do not access client systems without authorization. Maintain least privilege and tenant isolation.
